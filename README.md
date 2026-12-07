@@ -246,6 +246,7 @@ Models trained specifically to generate UI:
 - [Claude](https://claude.ai/) - Anthropic (commercial). Artifacts generates interactive React/HTML UIs in chat.
 - [ChatGPT](https://chatgpt.com/) - OpenAI (commercial). Canvas supports UI generation and editing.
 - [Gemini](https://gemini.google/overview/) - Google (commercial). Dynamic view and visual layout generate a custom interactive interface per prompt; also available in Google Search AI Mode.
+- [loom](https://github.com/aaen-studios/loom) - Aaen Studios (open source, MIT). Self-hosted agent app where agents answer with UIs written in Weft, a small UI language, drawn natively on desktop and iPhone.
 
 ---
 
