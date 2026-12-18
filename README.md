@@ -238,6 +238,7 @@ Models trained specifically to generate UI:
 - [Playwright MCP](https://github.com/microsoft/playwright-mcp) - Microsoft. MCP server for browser automation and UI regression testing workflows.
 - [shadcn-vue-mcp](https://github.com/HelloGGX/shadcn-vue-mcp) - HelloGGX. MCP server for shadcn-vue component knowledge.
 - [bestax-mcp](https://github.com/allxsmith/bestax/tree/main/bestax-mcp) - Alex Smith. Offline MCP server for Bestax, a React component library for Bulma v1, with props, examples, CSS variables and Agent Skills.
+- [refy MCP](https://refy.design/en/for-ai/agentic-design-system) - Vinícius Coimbra. MCP server for the refy design system (React and React Native) that finds components by need, validates generated code against the real props API and builds themes. Remote at `https://refy.design/mcp`.
 
 ### AI Products with UI Generation
 
