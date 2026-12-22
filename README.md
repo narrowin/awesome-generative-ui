@@ -224,6 +224,7 @@ Models trained specifically to generate UI:
 - [Figma Make](https://www.figma.com/make/) - Figma. Prompt-to-UI inside Figma that builds working interfaces using your existing components and design system.
 - [Magic Patterns](https://www.magicpatterns.com/) - Generate and iterate on React UI from prompts; can learn and apply an existing design system.
 - [Subframe](https://www.subframe.com/) - AI design tool built for code: compose production-ready React/Tailwind components on a canvas and export clean code.
+- [GliaKit Studio](https://www.gliakit.com/) - GliaKit (commercial, free trial). Designs every page of a web app from a prompt, spec or screenshot, and exports Next.js and shadcn/ui code.
 
 ### MCP Tools for UI
 
