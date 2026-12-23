@@ -309,6 +309,7 @@ Models trained specifically to generate UI:
 - [GPT-Vis](https://github.com/antvis/GPT-Vis) - AntV. Visualization components designed for LLM-generated outputs.
 - [Markstream](https://github.com/Simon-He95/markstream-vue) - Multi-framework streaming Markdown components for AI chat, with Mermaid, KaTeX, code highlighting, safe HTML, and SSR support.
 - [Pasta UI](https://pastaui.com/) - MIT-licensed shadcn/ui registry of 50+ React components for agent interfaces: prompt input, tool approvals, tool timelines, reasoning text, citations and file diffs.
+- [Synapse](https://github.com/HubbaishRana/synapse-ai-ui-components) - Hubbaish. MIT-licensed, zero-dependency components for AI assistants (voice orb, prompt box, streaming text, model picker, usage meter, thinking steps) for React, Vue 3 and HTML.
 
 ### Visualization
 
