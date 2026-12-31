@@ -224,6 +224,7 @@ Models trained specifically to generate UI:
 - [Figma Make](https://www.figma.com/make/) - Figma. Prompt-to-UI inside Figma that builds working interfaces using your existing components and design system.
 - [Magic Patterns](https://www.magicpatterns.com/) - Generate and iterate on React UI from prompts; can learn and apply an existing design system.
 - [Subframe](https://www.subframe.com/) - AI design tool built for code: compose production-ready React/Tailwind components on a canvas and export clean code.
+- [Silt](https://silt.app/) - Mac app for designing directly on a running Next.js or Vite React app; local coding agents edit the real code and open GitHub pull requests.
 
 ### MCP Tools for UI
 
