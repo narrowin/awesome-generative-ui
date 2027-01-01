@@ -261,6 +261,7 @@ Models trained specifically to generate UI:
 - [DOMPurify](https://github.com/cure53/DOMPurify) - Widely used HTML sanitizer for untrusted/generated markup.
 - [Sandpack](https://github.com/codesandbox/sandpack) - CodeSandbox. In-browser code sandboxing patterns for safe previews.
 - [E2B](https://github.com/e2b-dev/e2b) - Sandboxed code execution environments for running untrusted generated code.
+- [Krate](https://github.com/incyashraj/krate) - Yashraj Pardeshi. Runs model-written apps as WebAssembly components on the desktop or in a browser tab, asking the user before any file or network access.
 
 ---
 
